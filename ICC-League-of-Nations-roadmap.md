@@ -22,3 +22,15 @@ The League 8 consists of 12 teams, 6 of which who directly qualify (Bangladesh, 
 
 The League 8 is a double round-robin.
  
+### **_Round of 69_**
+The Round of 69 consists of 69 teams, which includes all of the Associate members (64 in total), along with 6, which are selected from Round 2.
+
+The Round of 69 is similar to that of the UEFA Champions League.
+
+### **_Round 2_**
+Round 2 is the second round of the League of Nations. It consists of the 72 teams which advanced from Round 1. Teams are separated into groups of 12 and play a double round-robin.
+
+### **_Round 1_**
+Round 1 is the first and opening round of the League of Nations. It consists of the 80 non-members teams of the ICC (ex. Cuba, Ukraine, Russia, and China).
+
+This round has teams separated into groups of 10 teams and play a double round-robin.
