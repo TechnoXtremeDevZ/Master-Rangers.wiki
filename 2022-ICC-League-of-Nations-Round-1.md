@@ -98,6 +98,54 @@ The 2022 LoN Round 1 occured from Jan. 11 - Apr. 26. and had 79 teams.
 * Japan
 * Costa Rica
 
+## **_Group A Matches_**
+# **France v Moldova, 1st Match**
+
+France - 127/6 (20 overs)
+
+Moldova - 128/8 (19.3 overs)
+
+**Moldova** won by 2 wickets (3 balls remaining)
+
+# **Iraq v Ghana, 2nd Match**
+
+Ghana - 78 (12.2 overs)
+
+Iraq - 80/6 (14.1 overs)
+
+**Iraq** won by 4 wickets (35 balls remaining)
+
+# **Malawi v Djibouti, 3rd Match**
+
+Djibouti - 109/9 (20 overs)
+
+Malawi - 77 (16.3 overs)
+
+**Djibouti** won by 32 runs
+
+# **Albania v Costa Rica, 4th Match**
+
+Albania - 148/5 (20 overs) & 11/1 (1 over)
+
+Costa Rica - 148/7 (20 overs) & 8/2 (0.5 over)
+
+**Albania** won by 3 runs in the Super Over.
+
+# **Luxembourg v Japan, 5th match**
+
+Japan - 167/2 (20 overs)
+
+Luxembourg - 151/5 (20 overs)
+
+**Japan** won by 16 runs
+
+
+
+
+
+
+
+
 
 
 
