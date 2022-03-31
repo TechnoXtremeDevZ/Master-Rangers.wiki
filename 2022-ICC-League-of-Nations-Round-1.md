@@ -86,7 +86,7 @@ The 2022 LoN Round 1 occured from Jan. 11 - Apr. 26. and had 79 teams.
 * Poland (79)
 * Portugal (80)
 
-
+### **_Group A_**
 
 
 
