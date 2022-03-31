@@ -87,16 +87,16 @@ The 2022 LoN Round 1 occured from Jan. 11 - Apr. 26. and had 79 teams.
 * Portugal (80)
 
 ### **_Group A_**
-* Malawi
-* Albania
-* Moldova
-* France
-* Luxembourg
-* Iraq
-* Ghana
-* Djibouti
-* Japan
-* Costa Rica
+* Japan (1st, promoted to Round 2)
+* Djibouti (2nd, promoted to Round 2)
+* Luxembourg (3rd, promoted to Round 2)
+* Albania (4th, promoted to Round 2)
+* Costa Rica (5th, promoted to Round 2)
+* Moldova (6th, promoted to Round 2)
+* Iraq (7th, promoted to Round 2)
+* France (8th, promoted to Round 2)
+* Ghana (9th, promoted to Round 2)
+* Malawi (10th, relegated to Round 1 Play-offs)
 
 ## **_Group A Matches_**
 # **France v Moldova, 1st Match**
