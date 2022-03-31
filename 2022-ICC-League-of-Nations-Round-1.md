@@ -139,6 +139,43 @@ Luxembourg - 151/5 (20 overs)
 
 **Japan** won by 16 runs
 
+## **_Group B_**
+* Bahrain
+* Iceland
+* Algeria
+* North Korea
+* Portugal
+* Honduras
+* Denmark
+* Israel
+* Estonia
+* Poland
+
+## **Matches**
+# **Bahrain v Poland, 6th Match**
+
+**_Report: Bahrain demolish Poland, Iceland suffers 20-run defeat against Denmark (ESPNcricinfo)_**
+
+Bahrain - 229/4 (20 overs)
+
+Poland - 138 (18.4 overs)
+
+Bahrain won by 91 runs
+
+# **Denmark v Iceland, 7th Match**
+
+Denmark - 140/5 (20 overs)
+
+Iceland - 120/8 (20 overs)
+
+Denmark won by 20 runs
+
+# **Israel v Algeria, 8th Match**
+
+
+
+
+
 
 
 
