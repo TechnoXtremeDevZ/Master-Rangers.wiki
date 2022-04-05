@@ -140,16 +140,16 @@ Luxembourg - 151/5 (20 overs)
 **Japan** won by 16 runs
 
 ## **_Group B_**
-* Bahrain
-* Iceland
-* Algeria
-* North Korea
-* Portugal
-* Honduras
-* Denmark
-* Israel
-* Estonia
-* Poland
+* Israel (1st, qualifies for Round 2)
+* Bahrain (2nd, qualifies for Round 2)
+* Portugal (3rd, qualifies for Round 2)
+* Denmark (4th, qualifies for Round 2)
+* Estonia (5th, qualifies for Round 2)
+* Honduras (6th, qualifies for Round 2)
+* North Korea (7th, qualifies for Round 2)
+* Iceland (8th, qualifies for Round 2)
+* Poland (9th, qualifies for Round 2)
+* Algeria (10th, relegated to Round 1 play-offs)
 
 ## **Matches**
 # **Bahrain v Poland, 6th Match**
