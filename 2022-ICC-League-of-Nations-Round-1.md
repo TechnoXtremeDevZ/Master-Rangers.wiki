@@ -171,8 +171,30 @@ Iceland - 120/8 (20 overs)
 Denmark won by 20 runs
 
 # **Israel v Algeria, 8th Match**
+**_Report: Israel crushes Algeria, Portugal victorious over Honduras (ESPNcricinfo)_**
+
+Israel - 227/7 (20 overs)
+
+Algeria - 56 (9.1 overs)
+
+Israel won by 171 runs
+
+# **Portugal v Honduras, 9th Match**
+
+Honduras - 138/9 (20 overs)
+
+Portugal - 139/5 (17.3 overs)
+
+Portugal won by 5 wickets (with 15 balls remaining)
 
 
+# **North Korea v Estonia, 10th Match**
+
+Estonia - 141/7 (20 overs)
+
+North Korea - 137/9 (20 overs)
+
+Estonia won by 4 runs
 
 
 
