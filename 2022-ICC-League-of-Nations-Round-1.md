@@ -189,6 +189,7 @@ Portugal won by 5 wickets (with 15 balls remaining)
 
 
 # **North Korea v Estonia, 10th Match**
+**_Report: Estonia's Kalle Vislapuu and Travis Beswick spins their way to victory, schedule for Group C released (ESPNcricinfo)_**
 
 Estonia - 141/7 (20 overs)
 
@@ -197,7 +198,34 @@ North Korea - 137/9 (20 overs)
 Estonia won by 4 runs
 
 
+## **Group C**
+* Croatia 
+* Laos
+* Austria
+* Kenya
+* Latvia
+* Comoros
+* Dominican Republic
+* Germany
+* South Korea
+* Haiti
 
+## **Group C matches**
+# **Germany v Laos, 11th Match**
+**_Germany rolls over Laos, Haiti achieves maiden win over Dominican Republic (ESPNcricinfo)_**
+
+Germany - 221/3 (20 overs)
+
+Laos - 119 (13.4 overs)
+
+Germany won by 102 runs
+
+# **Haiti v Dominican Republic, 12th Match**
+Dominican Republic - 147/6 (20 overs)
+
+Haiti - 148/8 (19.2 overs)
+
+Haiti won by 2 wickets (with 4 balls remaining)
 
 
 
