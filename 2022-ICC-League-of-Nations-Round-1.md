@@ -227,8 +227,30 @@ Haiti - 148/8 (19.2 overs)
 
 Haiti won by 2 wickets (with 4 balls remaining)
 
+# **Austria v Latvia, 13th Match**
+**_Report: Latvia defend 115 over Austria in low-scoring game, South Korea narrowly defeat Comoros (ESPNcricinfo)_**
 
+Latvia - 115/9 (20 overs)
 
+Austria - 103 (16.4 overs)
+
+Latvia won by 12 runs
+
+# **South Korea v Comoros, 14th Match**
+South Korea - 146/8 (20 overs)
+
+Comoros - 144/9 (20 overs)
+
+South Korea won by 2 runs
+
+# **Kenya v Croatia, 15th Match**
+**_Report: Croatia stun Kenya in first-ever T20I win, Malaysia, Kuwait, Bhutan in the mix for Group D (ESPNcricinfo)_**
+
+Kenya - 156/6 (20 overs)
+
+Croatia - 158/5 (18.5 overs)
+
+Croatia won by 5 wickets (with 6 balls remaining)
 
 
 
